@@ -4,59 +4,118 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rona Videogames</title>
-<meta name="description" content="Rona Videogames es un estudio independiente de videojuegos. Creadores de Quinze, un juego de cartas con baraja española.">
+<meta name="description" content="Rona Videogames. Creadores de Quinze, un juego de cartas con baraja española.">
 <meta property="og:title" content="Rona Videogames">
-<meta property="og:description" content="Estudio independiente de videojuegos. Creadores de Quinze.">
+<meta property="og:description" content="Creadores de Quinze, un juego de cartas con baraja española.">
 <meta property="og:image" content="https://jsolaresc.github.io/rona/img/og.jpg">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#323a6f">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700;800&family=Roboto:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="css/rona.css">
+<script>if(window.IntersectionObserver&&!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("con-revelar")</script>
 </head>
-<body>
-<div class="envoltura">
-  <header class="barra">
-    <a class="marca" href="./"><img src="img/rona-isotipo.png" alt="">RONA</a>
-    <nav><a href="#juegos">Juegos</a><a href="#contacto">Contacto</a><a href="privacidad/">Privacidad</a></nav>
-  </header>
+<body class="inicio">
+<div class="fondo" aria-hidden="true">
+  <img class="estrella e1" src="img/rona-isotipo.png" alt="">
+  <img class="estrella e2" src="img/rona-isotipo.png" alt="">
+  <img class="estrella e3" src="img/rona-isotipo.png" alt="">
+  <img class="estrella e4" src="img/rona-isotipo.png" alt="">
+</div>
 
-  <div class="portada">
-    <picture>
-      <source srcset="img/rona-logo.webp" type="image/webp">
-      <img class="logo" src="img/rona-logo.png" width="1000" height="386" alt="Rona Videogames">
-    </picture>
-    <p>Estudio independiente de videojuegos. Hacemos juegos cortos, simples de aprender y difíciles de soltar.</p>
+<header class="barra" id="barra">
+  <div class="envoltura barra-in">
+    <a class="marca" href="./" aria-label="Rona Videogames"><img src="img/rona-isotipo.png" width="40" height="40" alt=""></a>
+    <nav class="menu">
+      <a href="#juegos" data-i18n="nav.juegos">Juegos</a>
+      <a href="#contacto" data-i18n="nav.contacto">Contacto</a>
+      <a href="privacidad/" data-legal="privacidad" data-i18n="nav.privacidad">Privacidad</a>
+    </nav>
+    <div class="idiomas" id="idiomas">
+      <button type="button" class="idioma-btn" aria-haspopup="true" aria-expanded="false" aria-controls="idioma-lista" data-i18n-aria="idioma">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm-9 9h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg>
+        <span class="idioma-cod">ES</span>
+        <svg class="flecha" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <ul class="idioma-lista" id="idioma-lista" role="menu" hidden>
+        <li role="none"><button type="button" role="menuitemradio" data-lang="es" lang="es">Español</button></li>
+        <li role="none"><button type="button" role="menuitemradio" data-lang="en" lang="en">English</button></li>
+        <li role="none"><button type="button" role="menuitemradio" data-lang="pt" lang="pt">Português</button></li>
+        <li role="none"><button type="button" role="menuitemradio" data-lang="fr" lang="fr">Français</button></li>
+        <li role="none"><button type="button" role="menuitemradio" data-lang="it" lang="it">Italiano</button></li>
+      </ul>
+    </div>
   </div>
+</header>
 
-  <section id="juegos">
-    <h2>Juegos</h2>
-    <article class="tarjeta juego">
-      <img src="img/quinze-icono.png" width="140" height="140" alt="Ícono de Quinze">
-      <div>
-        <h3>Quinze</h3>
-        <p>Un juego de cartas con baraja española. Armá manos que sumen 15, juntá Monos que cambian las reglas y llegá hasta el Jefe de cada nivel.</p>
-        <div class="botones">
-          <a class="boton" href="https://jsolaresc.github.io/15/">Jugar en el navegador</a>
-          <span class="boton apagado" title="Pronto en Google Play">Google Play · próximamente</span>
-          <a class="boton sec" href="privacidad/">Privacidad</a>
-        </div>
-      </div>
-    </article>
-  </section>
-
-  <section id="contacto" class="contacto">
-    <h2>Contacto</h2>
-    <div class="tarjeta">
-      <p>Consultas, errores, prensa o soporte de nuestros juegos:</p>
-      <a class="mail" href="mailto:ronavideogames@gmail.com">ronavideogames@gmail.com</a>
+<main>
+  <section class="portada">
+    <div class="envoltura">
+      <picture>
+        <source srcset="img/rona-logo.webp" type="image/webp">
+        <img class="logo" src="img/rona-logo.png" width="1000" height="386" alt="Rona Videogames">
+      </picture>
+      <a class="bajar" href="#juegos" data-i18n-aria="bajar" aria-label="Ver juegos">
+        <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></svg>
+      </a>
     </div>
   </section>
 
-  <footer>
-    <a href="privacidad/">Política de privacidad</a>·<a href="privacy/">Privacy policy</a>·<a href="condiciones/">Condiciones del servicio</a>·<a href="mailto:ronavideogames@gmail.com">Contacto</a>
+  <section id="juegos" class="seccion">
+    <div class="envoltura">
+      <h2 class="titulo-seccion revelar" data-i18n="juegos.titulo">Juegos</h2>
+
+      <article class="juego revelar">
+        <div class="juego-arte">
+          <img src="img/quinze-icono.png" width="512" height="512" alt="Quinze" loading="lazy">
+        </div>
+        <div class="juego-info">
+          <ul class="etiquetas">
+            <li data-i18n="quinze.tag1">Cartas</li>
+            <li data-i18n="quinze.tag2">Baraja española</li>
+            <li>Android</li>
+          </ul>
+          <h3>Quinze</h3>
+          <p data-i18n="quinze.desc">Un juego de cartas con baraja española. Armá manos que sumen 15, juntá Monos que cambian las reglas y llegá hasta el Jefe de cada nivel.</p>
+          <div class="botones">
+            <span class="boton apagado" aria-disabled="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5Z"/></svg>
+              <span data-i18n="quinze.play">Google Play · próximamente</span>
+            </span>
+            <a class="boton fantasma" href="privacidad/" data-legal="privacidad" data-i18n="quinze.privacidad">Privacidad</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="contacto" class="seccion">
+    <div class="envoltura">
+      <h2 class="titulo-seccion revelar" data-i18n="contacto.titulo">Contacto</h2>
+      <div class="contacto revelar">
+        <p data-i18n="contacto.texto">Consultas, errores, prensa o soporte de nuestros juegos:</p>
+        <div class="contacto-acciones">
+          <a class="mail" href="mailto:ronavideogames@gmail.com">ronavideogames@gmail.com</a>
+          <button type="button" class="boton chico" id="copiar" data-i18n="contacto.copiar">Copiar</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="envoltura">
+    <img class="pie-iso" src="img/rona-isotipo.png" width="28" height="28" alt="">
+    <nav class="pie-links">
+      <a href="privacidad/">Política de privacidad</a><a href="privacy/">Privacy policy</a><a href="condiciones/">Condiciones del servicio</a><a href="mailto:ronavideogames@gmail.com" data-i18n="nav.contacto">Contacto</a>
+    </nav>
     <p>© 2026 Rona Videogames</p>
-  </footer>
-</div>
+  </div>
+</footer>
+
+<script src="js/rona.js"></script>
 </body>
 </html>
