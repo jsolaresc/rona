@@ -1,0 +1,72 @@
+:root{
+  --rosa:#ffaeda; --lila:#9c98ff; --azul:#4e5fb5; --noche:#323a6f; --violeta:#8e75b8;
+  --tinta:#16182e; --papel:#ffffff;
+  --sombra:6px 6px 0 #000;
+  --fuente:"Futura","Century Gothic","Avenir Next","Avenir","Montserrat","Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{background:var(--noche)}
+body{
+  margin:0; min-height:100vh; color:var(--papel); font-family:var(--fuente); line-height:1.55;
+}
+body::before{
+  content:""; position:fixed; inset:0; z-index:-1;
+  background:
+    radial-gradient(70% 55% at 0% 0%, var(--rosa) 0%, rgba(255,174,218,0) 70%),
+    radial-gradient(60% 50% at 100% 0%, var(--lila) 0%, rgba(156,152,255,0) 75%),
+    radial-gradient(55% 45% at 0% 100%, var(--azul) 0%, rgba(78,95,181,0) 80%),
+    linear-gradient(180deg, #a98ad6 0%, #6f63a9 45%, var(--noche) 100%);
+}
+a{color:inherit}
+.envoltura{width:min(960px,100% - 40px); margin:0 auto}
+header.barra{display:flex; align-items:center; justify-content:space-between; padding:18px 0}
+header.barra .marca{display:flex; align-items:center; gap:10px; text-decoration:none; font-weight:800; letter-spacing:.06em}
+header.barra .marca img{width:34px; height:34px}
+header.barra nav{display:flex; gap:18px; font-weight:600}
+header.barra nav a{text-decoration:none; opacity:.9}
+header.barra nav a:hover{opacity:1; text-decoration:underline}
+.portada{text-align:center; padding:64px 0 72px}
+.portada .logo{width:min(560px,92%); height:auto; display:block; margin:0 auto}
+.portada p{font-size:clamp(1.05rem,2.6vw,1.35rem); margin:28px auto 0; max-width:34ch; text-shadow:0 1px 2px rgba(0,0,0,.25)}
+h2{font-size:clamp(1.5rem,4vw,2.1rem); letter-spacing:.04em; margin:0 0 20px; text-transform:uppercase}
+section{padding:24px 0 40px}
+.tarjeta{
+  background:var(--papel); color:var(--tinta); border:3px solid #000; border-radius:20px; box-shadow:var(--sombra);
+  padding:24px;
+}
+.juego{display:grid; grid-template-columns:140px 1fr; gap:24px; align-items:center}
+.juego img{width:140px; height:140px; border-radius:28px; border:3px solid #000; display:block}
+.juego h3{margin:0 0 6px; font-size:1.7rem}
+.juego p{margin:0 0 16px}
+.botones{display:flex; flex-wrap:wrap; gap:12px}
+.boton{
+  display:inline-block; padding:11px 18px; border:3px solid #000; border-radius:14px; background:var(--lila); color:#000;
+  font-weight:800; text-decoration:none; box-shadow:4px 4px 0 #000; transition:transform .08s, box-shadow .08s;
+}
+.boton:hover{transform:translate(-1px,-1px); box-shadow:5px 5px 0 #000}
+.boton:active{transform:translate(3px,3px); box-shadow:1px 1px 0 #000}
+.boton.sec{background:#fff}
+.boton.apagado{background:#e9e8f3; color:#555; box-shadow:none; cursor:default}
+.contacto{text-align:center}
+.contacto a.mail{font-size:clamp(1.1rem,3.4vw,1.6rem); font-weight:800; word-break:break-all}
+footer{padding:32px 0 40px; text-align:center; font-size:.92rem; opacity:.9}
+footer a{margin:0 8px}
+/* Textos legales */
+.legal{padding:8px 0 40px}
+.legal .tarjeta{padding:clamp(20px,4vw,44px)}
+.legal h1{margin:0 0 4px; font-size:clamp(1.6rem,4.5vw,2.3rem)}
+.legal h2{font-size:1.2rem; text-transform:none; letter-spacing:0; margin:30px 0 8px}
+.legal p,.legal li{font-size:1rem}
+.legal .fecha{color:#555; margin:0 0 18px}
+.legal .idioma{float:right; font-weight:700}
+.legal table{border-collapse:collapse; width:100%; margin:8px 0; font-size:.95rem}
+.legal th,.legal td{border:2px solid #000; padding:8px 10px; text-align:left; vertical-align:top}
+.legal th{background:#efeeff}
+@media (max-width:600px){
+  .juego{grid-template-columns:1fr; text-align:center}
+  .juego img{margin:0 auto}
+  .botones{justify-content:center}
+  header.barra nav{gap:12px; font-size:.95rem}
+  .legal .idioma{float:none; display:block; margin-bottom:8px}
+  .legal table{display:block; overflow-x:auto}
+}
